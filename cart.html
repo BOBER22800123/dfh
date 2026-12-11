@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кошик — AURA Beauty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">AURA<span>.</span></a>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="contacts.html">Про бренд</a>
+      <a href="cart.html" class="active cart-pill">Кошик (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-header">
+      <span class="eyebrow">Ваше замовлення</span>
+      <h1>Кошик покупок</h1>
+      <p>Безкоштовна доставка при замовленні від 1 500 ₴</p>
+    </div>
+
+    <div class="cart-layout">
+      <div class="cart-box">
+        <div id="cart-items"></div>
+      </div>
+
+      <div class="cart-box" id="summary-box">
+        <h3 style="font-size: 24px; margin-bottom: 16px;">Підсумок</h3>
+        <div class="summary-row">
+          <span>Вартість товарів:</span>
+          <span id="subtotal-price">0 ₴</span>
+        </div>
+        <div class="summary-row">
+          <span>Доставка:</span>
+          <span id="delivery-price">Безкоштовно</span>
+        </div>
+        <div class="summary-total">
+          <span>Разом:</span>
+          <span id="cart-total">0 ₴</span>
+        </div>
+        <button class="btn" id="checkout-btn" style="width: 100%; margin-top: 20px;" onclick="checkout()">Оформити замовлення</button>
+        <a href="catalog.html" style="display: block; text-align: center; margin-top: 14px; font-size: 12.5px; color: var(--ink-muted); text-decoration: none;">← Повернутися до каталогу</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 <strong>AURA Beauty</strong>. Усі права захищені.</div>
+    <div class="footer-links">
+      <a href="index.html">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="contacts.html">Шоуруми</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

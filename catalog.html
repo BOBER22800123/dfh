@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — AURA Beauty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">AURA<span>.</span></a>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="catalog.html" class="active">Каталог</a>
+      <a href="contacts.html">Про бренд</a>
+      <a href="cart.html" class="cart-pill">Кошик (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-header">
+      <span class="eyebrow">Колекція засобів</span>
+      <h1>Каталог косметики</h1>
+      <p>Оберіть ідеальний догляд під потреби вашої шкіри</p>
+    </div>
+
+    <!-- Кнопки фільтрації -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">Усі засоби</button>
+      <button class="filter-btn" onclick="filterProducts('face', this)">Для обличчя</button>
+      <button class="filter-btn" onclick="filterProducts('cleansing', this)">Очищення</button>
+      <button class="filter-btn" onclick="filterProducts('lips', this)">Для губ</button>
+    </div>
+
+    <div class="products-grid" id="catalog-grid">
+      <div class="product-card" data-category="face">
+        <span class="badge-tag">Хіт</span>
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=85" alt="Glow C Serum" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Сироватка • 30 мл</span>
+            <span>★ 4.9</span>
+          </div>
+          <h3>Glow C Serum</h3>
+          <p class="product-desc">Освітлення пігментації, антиоксидантний захист та рівний тон обличчя.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">850 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Glow C Serum (30 мл)', 850)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="face">
+        <span class="badge-tag">Must-Have</span>
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=500&q=85" alt="Hydra Soft Cream" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Крем • 50 мл</span>
+            <span>★ 5.0</span>
+          </div>
+          <h3>Hydra Soft Cream</h3>
+          <p class="product-desc">Інтенсивне зволоження на 24 години з керамідами та екстрактом центели.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">720 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Hydra Soft Cream (50 мл)', 720)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="cleansing">
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=500&q=85" alt="Pure Cloud Foam" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Пінка • 150 мл</span>
+            <span>★ 4.8</span>
+          </div>
+          <h3>Pure Cloud Foam</h3>
+          <p class="product-desc">Невагома мус-пінка з амінокислотами для м'якого очищення без відчуття стягнутості.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">540 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Pure Cloud Foam (150 мл)', 540)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="lips">
+        <span class="badge-tag">Новинка</span>
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=500&q=85" alt="Velvet Lip Oil" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Олія для губ • 10 мл</span>
+            <span>★ 4.9</span>
+          </div>
+          <h3>Velvet Lip Oil</h3>
+          <p class="product-desc">Глибоке живлення, відновлення та ніжний рожевий відтінок з олією шипшини.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">490 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Velvet Lip Oil (10 мл)', 490)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="cleansing">
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=500&q=85" alt="Pink Clay Mask" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Маска • 75 мл</span>
+            <span>★ 4.7</span>
+          </div>
+          <h3>Pink Clay Mask</h3>
+          <p class="product-desc">Делікатний детокс з французькою рожевою глиною, звуження пор та матовість.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">630 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Pink Clay Mask (75 мл)', 630)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="face">
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=85" alt="Rose Mist Toner" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Тонік-міст • 100 мл</span>
+            <span>★ 4.9</span>
+          </div>
+          <h3>Rose Mist Toner</h3>
+          <p class="product-desc">Гідролат дамаської троянди для миттєвого освіження та відновлення pH-балансу.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">460 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Rose Mist Toner (100 мл)', 460)">У кошик</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 <strong>AURA Beauty</strong>. Усі права захищені.</div>
+    <div class="footer-links">
+      <a href="index.html">Головна</a>
+      <a href="contacts.html">Шоуруми</a>
+      <a href="cart.html">Кошик</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

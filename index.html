@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA Beauty — Естетика природного догляду</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">AURA<span>.</span></a>
+    <nav>
+      <a href="index.html" class="active">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="contacts.html">Про бренд</a>
+      <a href="cart.html" class="cart-pill">Кошик (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero-секція у стилі Figma -->
+    <section class="hero-figma">
+      <div>
+        <span class="eyebrow">✦ Нова весняна колекція 2026</span>
+        <h1>Мистецтво ніжного <i>сяйва</i> вашої шкіри</h1>
+        <p>
+          Формули нового покоління на основі органічних олій, пептидів та ботанічних екстрактів. Створено для щоденного ритуалу краси.
+        </p>
+        <div class="hero-actions">
+          <a href="catalog.html" class="btn">Відкрити каталог</a>
+          <a href="contacts.html" class="btn btn-outline">Філософія бренду</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>98%</strong>
+            <span>Натуральних компонентів</span>
+          </div>
+          <div class="stat-item">
+            <strong>15k+</strong>
+            <span>Задоволених клієнтів</span>
+          </div>
+          <div class="stat-item">
+            <strong>0%</strong>
+            <span>Силіконів та парабенів</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=700&q=85" alt="AURA Beauty Collection">
+        <div class="floating-badge">
+          <strong>Вибір дерматологів</strong>
+          <span>✦ Сертифікована органіка ECOCERT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бестселери -->
+    <div class="section-header">
+      <span class="eyebrow">Бестселери сезону</span>
+      <h2>Культові засоби AURA</h2>
+      <p>Продукти, які закохують з першого нанесення</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <span class="badge-tag">Хіт продажу</span>
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=85" alt="Сироватка Glow C" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Сироватка • 30 мл</span>
+            <span>★ 4.9</span>
+          </div>
+          <h3>Glow C Serum</h3>
+          <p class="product-desc">Стабілізований вітамін С та ферулова кислота для миттєвого сяйва.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">850 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Glow C Serum (30 мл)', 850)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="badge-tag">Зволоження</span>
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=500&q=85" alt="Крем Hydra Soft" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Крем • 50 мл</span>
+            <span>★ 5.0</span>
+          </div>
+          <h3>Hydra Soft Cream</h3>
+          <p class="product-desc">Гіалуронова кислота та сквалан для глибокого відновлення бар'єру.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">720 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Hydra Soft Cream (50 мл)', 720)">У кошик</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="badge-tag">Новинка</span>
+        <div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=500&q=85" alt="Олія для губ Velvet" class="product-img">
+          </div>
+          <div class="product-meta">
+            <span>Догляд за губами • 10 мл</span>
+            <span>★ 4.8</span>
+          </div>
+          <h3>Velvet Lip Oil</h3>
+          <p class="product-desc">Олія солодкого мигдалю та вітамін Е для дзеркального блиску без липкості.</p>
+        </div>
+        <div class="product-footer">
+          <span class="price">490 ₴</span>
+          <button class="btn btn-sm" onclick="addToCart('Velvet Lip Oil (10 мл)', 490)">У кошик</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Переваги -->
+    <div class="features-grid">
+      <div class="feature-box">
+        <div class="feature-icon">🌿</div>
+        <h3>Чисті формули</h3>
+        <p>Жодних агресивних сульфатів, штучних барвників чи мінеральних олій у складі.</p>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon">🐰</div>
+        <h3>Cruelty-Free</h3>
+        <p>Ми ніколи не тестуємо продукцію на тваринах та підтримуємо етичне виробництво.</p>
+      </div>
+      <div class="feature-box">
+        <div class="feature-icon">♻️</div>
+        <h3>Еко-естетика</h3>
+        <p>Флакони з матового скла та пакування з переробленого бавовняного паперу.</p>
+      </div>
+    </div>
+
+    <!-- Історія бренду -->
+    <section class="story-banner">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=85" alt="Лабораторія AURA">
+      <div>
+        <span class="eyebrow">Наша філософія</span>
+        <h2>Догляд як медитація та турбота про себе</h2>
+        <p>
+          Ми віримо, що косметика не повинна маскувати природну красу — вона покликана розкривати її. Кожен флакон AURA створений у власній лабораторії з любов'ю до деталей і повагою до чутливої шкіри.
+        </p>
+        <a href="contacts.html" class="btn btn-outline">Дізнатися більше</a>
+      </div>
+    </section>
+
+    <!-- Відгуки -->
+    <div class="section-header">
+      <span class="eyebrow">Відгуки спільноти</span>
+      <h2>Що кажуть наші клієнти</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>«Сироватка Glow C повністю змінила стан моєї шкіри за два тижні. Тон став рівним, а обличчя буквально світиться зсередини!»</p>
+        <div class="reviewer">— Олена К., Київ</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>«Неймовірні текстури та дуже делікатний аромат. Крем Hydra Soft рятує мою суху шкіру навіть узимку.»</p>
+        <div class="reviewer">— Марія В., Львів</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>«Окрема насолода — це естетика баночок на поличці у ванній. Олія для губ Velvet тепер завжди в моїй сумочці.»</p>
+        <div class="reviewer">— Анастасія Д., Одеса</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>&copy; 2026 <strong>AURA Beauty</strong>. Усі права захищені.</div>
+    <div class="footer-links">
+      <a href="catalog.html">Каталог</a>
+      <a href="contacts.html">Шоуруми</a>
+      <a href="cart.html">Кошик</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
